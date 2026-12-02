@@ -1,0 +1,40 @@
+{
+  "name": "condominio-encomendas",
+  "version": "1.0.0",
+  "description": "Sistema de Gerenciamento de Encomendas para Condomínios",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "db:migrate": "tsx scripts/migrate.ts",
+    "db:migrate:security": "tsx scripts/migrate-security.ts",
+    "db:seed": "tsx scripts/seed.ts",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@fastify/cookie": "^11.1.5",
+    "@fastify/cors": "^11.4.3",
+    "@fastify/rate-limit": "^9.1.0",
+    "@fastify/swagger": "^9.9.5",
+    "@fastify/swagger-ui": "^6.1.5",
+    "@neon/config": "^1.14.13",
+    "@neon/env": "^2.1.16",
+    "@neondatabase/serverless": "^0.10.4",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.0",
+    "drizzle-orm": "^0.45.4",
+    "fastify": "^5.12.8",
+    "fastify-type-provider-zod": "^7.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/node": "^22.20.7",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}
